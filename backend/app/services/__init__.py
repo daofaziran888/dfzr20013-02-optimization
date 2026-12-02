@@ -5,6 +5,7 @@ from app.services.base import BaseModuleService
 from app.services.proposal import ProposalService
 from app.services.venue import VenueService
 from app.services.vendor_quote import VendorQuoteService
+from app.services.procurement import ProcurementService
 from app.services.runway import RunwayService
 from app.services.cost_control import CostControlService
 from app.services.guest_list import GuestListService
@@ -25,6 +26,7 @@ SERVICES: dict[str, BaseModuleService] = {
     "proposal": ProposalService(),
     "venue": VenueService(),
     "vendor_quote": VendorQuoteService(),
+    "procurement": ProcurementService(),
     "runway": RunwayService(),
     "cost_control": CostControlService(),
     "guest_list": GuestListService(),
